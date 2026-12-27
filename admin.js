@@ -155,6 +155,7 @@
     } else {
       statusBits.push(config.smtpConfigured ? "SMTP 연동됨" : "로컬 모드 (메일앱/복사 사용)");
     }
+    if (config.autoNotifyNtfy && config.ntfyTopic) statusBits.push("휴대폰 푸시(ntfy) ON");
     if (config.webhookUrl) statusBits.push("웹훅 연동됨");
     document.getElementById("kpiAutomationStatus").textContent = statusBits.join(" · ");
   }
@@ -471,6 +472,8 @@
     document.getElementById("cfgContactEmail").value = config.contactEmail || "hantaggesports@gmail.com";
     document.getElementById("cfgKakaoUrl").value = config.kakaoChannelUrl || "";
     document.getElementById("cfgBookingUrl").value = config.bookingUrl || "";
+    document.getElementById("cfgNtfyTopic").value = config.ntfyTopic || "hantagg-career-2612-x8k4";
+    document.getElementById("cfgAutoNtfy").checked = config.autoNotifyNtfy !== false;
     document.getElementById("cfgWebhookUrl").value = config.webhookUrl || "";
     document.getElementById("cfgAutoWebhook").checked = Boolean(config.autoNotifyWebhook);
     document.getElementById("cfgSmtpHost").value = config.smtpHost || "smtp.gmail.com";
@@ -503,6 +506,8 @@
       contactEmail: document.getElementById("cfgContactEmail").value.trim(),
       kakaoChannelUrl: document.getElementById("cfgKakaoUrl").value.trim(),
       bookingUrl: document.getElementById("cfgBookingUrl").value.trim(),
+      ntfyTopic: document.getElementById("cfgNtfyTopic").value.trim(),
+      autoNotifyNtfy: document.getElementById("cfgAutoNtfy").checked,
       webhookUrl: document.getElementById("cfgWebhookUrl").value.trim(),
       autoNotifyWebhook: document.getElementById("cfgAutoWebhook").checked,
       smtpHost: document.getElementById("cfgSmtpHost").value.trim(),
@@ -543,6 +548,24 @@
       sessionStorage.setItem(SESSION_KEY, newPassword);
       document.getElementById("cfgNewAdminPassword").value = "";
       showToast(res.message || "운영자 비밀번호가 변경되었습니다.");
+    } catch (err) {
+      showToast(err.message);
+    }
+  });
+
+  document.getElementById("testNtfyBtn").addEventListener("click", async () => {
+    const ntfyTopic = document.getElementById("cfgNtfyTopic").value.trim();
+    if (!ntfyTopic) {
+      showToast("먼저 ntfy 토픽 이름을 입력해 주세요.");
+      return;
+    }
+    try {
+      const res = await apiCall(
+        "testNtfy",
+        { ntfyTopic },
+        { method: "POST", url: "/api/config/test-ntfy" }
+      );
+      showToast(res.message);
     } catch (err) {
       showToast(err.message);
     }
