@@ -570,10 +570,21 @@
   max-width: 760px;
 }
 
+#settingsForm {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+}
+
 .settings-body {
   display: flex;
   flex-direction: column;
   gap: 22px;
+  min-height: 0;
+  overflow-y: auto;
+  flex: 1;
 }
 
 .settings-section {
