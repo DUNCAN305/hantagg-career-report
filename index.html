@@ -1,0 +1,962 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>한타지지 커리어 리포트 | H-INDEX v.5 이스포츠 역량 진단 및 신청</title>
+  <meta name="description" content="이스포츠 채용 기준으로 측정한 H-INDEX v.5 역량 진단과 합격 전략. 국내 28개 이스포츠 기업·기관 채용 데이터를 반영한 15페이지 맞춤형 한타지지 커리어 리포트를 신청하세요." />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Sticky Navigation -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand-lockup" aria-label="한타지지 커리어 리포트 홈">
+        <svg class="brand-wordmark" viewBox="0 0 116 30" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <!-- 한 -->
+          <path d="M12.5 3V6.5M3 7H22M12.5 10.5C7.8 10.5 5 12.2 5 14.5C5 16.8 7.8 18.5 12.5 18.5C17.2 18.5 20 16.8 20 14.5C20 12.2 17.2 10.5 12.5 10.5ZM25 3V21M25 12H29M8 21.5V27H26" stroke="currentColor" stroke-width="1.9" stroke-linecap="square"/>
+          <!-- 타 -->
+          <path d="M35 6H49M35 12.5H48M35 6V19.5C35 20.5 35.8 21 37 21H50M54 3V27M54 13.5H59" stroke="currentColor" stroke-width="1.9" stroke-linecap="square"/>
+          <!-- 지 -->
+          <path d="M65 7H81M73 7L64.5 22.5M73 7L81.5 22.5M86 3V27" stroke="currentColor" stroke-width="1.9" stroke-linecap="square"/>
+          <!-- 지 -->
+          <path d="M93 7H109M101 7L92.5 22.5M101 7L109.5 22.5M114 3V27" stroke="currentColor" stroke-width="1.9" stroke-linecap="square"/>
+        </svg>
+        <span class="brand-divider"></span>
+        <span class="brand-sub">CAREER REPORT <span class="badge-v5">v.5</span></span>
+      </a>
+
+      <nav class="main-nav" aria-label="주요 메뉴">
+        <a href="#h-index">H-INDEX란</a>
+        <a href="#preview">리포트 미리보기</a>
+        <a href="#employers">28개사 DB</a>
+        <a href="#pricing">이용 플랜</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn-ghost-light" id="openLookupBtn">
+          신청 조회 <span class="lookup-count" id="lookupCountBadge" hidden>0</span>
+        </button>
+        <a href="#apply" class="btn-primary-sm">리포트 신청</a>
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="메뉴 열기" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Nav Drawer -->
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <a href="#h-index" class="mobile-nav-link">H-INDEX란</a>
+      <a href="#preview" class="mobile-nav-link">리포트 미리보기</a>
+      <a href="#employers" class="mobile-nav-link">28개사 DB</a>
+      <a href="#pricing" class="mobile-nav-link">이용 플랜</a>
+      <a href="#faq" class="mobile-nav-link">FAQ</a>
+      <button type="button" class="mobile-nav-link mobile-lookup-btn" id="mobileLookupBtn">신청 내역 조회</button>
+      <a href="#apply" class="btn-primary mobile-nav-cta">리포트 신청하기</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. Editorial Dark Hero (Inspired directly by v.5 PDF Page 1 Cover) -->
+    <section class="hero-section">
+      <!-- Wireframe Globe Decoration matching Page 1 of Hanta.gg Career Report -->
+      <svg class="hero-globe" viewBox="0 0 600 600" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <circle cx="300" cy="300" r="260" stroke="rgba(255,255,255,0.11)" stroke-width="1"/>
+        <ellipse cx="300" cy="300" rx="200" ry="260" stroke="rgba(255,255,255,0.09)" stroke-width="1"/>
+        <ellipse cx="300" cy="300" rx="125" ry="260" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+        <ellipse cx="300" cy="300" rx="45" ry="260" stroke="rgba(255,255,255,0.07)" stroke-width="1"/>
+        <line x1="40" y1="300" x2="560" y2="300" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+        <ellipse cx="300" cy="300" rx="260" ry="190" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+        <ellipse cx="300" cy="300" rx="260" ry="105" stroke="rgba(255,255,255,0.07)" stroke-width="1"/>
+        <ellipse cx="300" cy="145" rx="208" ry="42" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+        <ellipse cx="300" cy="455" rx="208" ry="42" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+      </svg>
+
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="hero-eyebrow">
+            <span class="eyebrow-dot"></span>
+            <span>2026 HANTA.GG CAREER REPORT · H-INDEX v.5</span>
+          </div>
+
+          <h1 class="hero-title">
+            이스포츠 채용 기준으로 측정한<br />
+            <span class="highlight-yellow">H-INDEX</span> 역량 진단과<br />
+            합격 전략
+          </h1>
+
+          <p class="hero-lead">
+            막연한 격려 대신, 현업 채용담당자가 서류에서 객관적으로 확인하는 근거만으로 진단합니다.
+            국내 28개 이스포츠 기업·기관의 2026 채용 기준을 반영한 <strong>15~16페이지 맞춤 PDF 리포트</strong>로
+            지금 당장 고쳐야 할 이력서 문장과 3개월 합격 로드맵을 받아보세요.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#apply" class="btn-primary btn-lg">
+              커리어 리포트 신청하기
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </a>
+            <a href="#preview" class="btn-outline-dark btn-lg">실제 리포트 미리보기</a>
+          </div>
+
+          <div class="hero-meta-strip">
+            <div class="meta-item">
+              <span class="meta-label">EVALUATION TRACK</span>
+              <span class="meta-val">Entry · Pro 2트랙</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label">REPORT SCOPE</span>
+              <span class="meta-val">10개 챕터 · 15~16p PDF</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label">TURNAROUND</span>
+              <span class="meta-val">영업일 2~3일 이메일 발송</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Sample Report Card (Styled after v.5 PDF) -->
+        <div class="hero-card-wrap">
+          <div class="report-mockup-card">
+            <div class="mockup-top-bar">
+              <span class="mockup-tag">SAMPLE DIAGNOSIS · v.5</span>
+              <div class="sample-switcher" role="tablist" aria-label="샘플 지원자 전환">
+                <button type="button" class="sample-pill active" data-sample="marketing" role="tab" aria-selected="true">프로팀 마케팅</button>
+                <button type="button" class="sample-pill" data-sample="broadcast" role="tab" aria-selected="false">이스포츠 진행자</button>
+                <button type="button" class="sample-pill" data-sample="ops" role="tab" aria-selected="false">리그 운영·어드민</button>
+              </div>
+            </div>
+
+            <div class="mockup-header">
+              <div>
+                <p class="mockup-prepared">PREPARED FOR · <span id="heroSampleTrack">Entry 트랙 (신입·인턴)</span></p>
+                <h2 class="mockup-persona" id="heroSampleTitle">학과 이스포츠 리그를 직접 설계·중계해 본 팬 경험 마케터</h2>
+              </div>
+              <div class="mockup-score-box">
+                <span class="score-caption">H-INDEX</span>
+                <div class="score-number"><span id="heroSampleScore">55.2</span><small>/100</small></div>
+                <span class="score-status" id="heroSampleStatus">1~3개월 집중 보완 후 지원 권장</span>
+              </div>
+            </div>
+
+            <div class="mockup-visual-grid">
+              <div class="mockup-radar-box">
+                <svg id="heroRadarSvg" viewBox="0 0 320 245" class="radar-svg" aria-label="H-INDEX 6대 역량 레이더 차트"></svg>
+              </div>
+              <div class="mockup-metrics-list" id="heroMetricsList">
+                <!-- Populated by app.js -->
+              </div>
+            </div>
+
+            <div class="mockup-growth-bar">
+              <div class="growth-label">
+                <span class="yellow-pill-xs">성장 시뮬레이션</span>
+                <span id="heroGrowthText">서류 미기재 수치·링크 보완 시 <strong>55.2 → 71.8점</strong> 상승 예상</span>
+              </div>
+              <div class="growth-steps" id="heroGrowthSteps">
+                <!-- Populated by app.js -->
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Trust Metrics Bar (Directly from 한타지지 회사소개서 & 사업계획서) -->
+      <div class="trust-bar">
+        <div class="container trust-grid">
+          <div class="trust-stat">
+            <span class="trust-num">28<small>개사</small></span>
+            <span class="trust-desc">2026 국내 주요 이스포츠 기업·기관 채용 DB</span>
+          </div>
+          <div class="trust-stat">
+            <span class="trust-num">4,000<small>+</small></span>
+            <span class="trust-desc">한타지지 누적 채용 공고·포트폴리오 데이터</span>
+          </div>
+          <div class="trust-stat">
+            <span class="trust-num">72.7<small>%</small></span>
+            <span class="trust-desc">한타지지 커리어 커뮤니티 회원 재방문율</span>
+          </div>
+          <div class="trust-stat">
+            <span class="trust-num">10<small>개 챕터</small></span>
+            <span class="trust-desc">H-INDEX 진단부터 D-1 Action까지 15~16p</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. H-INDEX v.5 Methodology & Interactive Weight Simulator -->
+    <section class="section section-light" id="h-index">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-num-pill"><span>01</span> WHY H-INDEX v.5</div>
+          <h2 class="section-title">성적표가 아닌, <span>합격을 만드는 처방전</span>입니다</h2>
+          <p class="section-subtitle">
+            기존 이력서 첨삭의 추상적인 감상평을 없앴습니다. 5년 이상 이스포츠 현장·심판 경력과 현직자 어드바이저가 설계한
+            H-INDEX v.5 루브릭으로 서류의 빈틈을 숫자와 실행 문장으로 바꿉니다.
+          </p>
+        </div>
+
+        <!-- Core Verification Principle Box (Exact wording from H-Index v.5) -->
+        <div class="principle-banner">
+          <div class="principle-badge">서류 검증 원칙</div>
+          <p>
+            “H-INDEX 점수는 지원자의 잠재력이 아닌, <strong>제출된 서류에서 채용담당자가 객관적으로 확인할 수 있는 근거만을 기준으로 산출</strong>됩니다.”
+          </p>
+        </div>
+
+        <!-- 4 Pillars of v.5 -->
+        <div class="pillars-grid">
+          <article class="pillar-card">
+            <div class="pillar-num">01</div>
+            <h3>Entry · Pro 2트랙 정밀 모델</h3>
+            <p>
+              신입·인턴(유관 정규직 2년 미만)은 <strong>공통 60% + 직무 40%</strong>로 현장 실행력과 포트폴리오 논리성을,
+              경력(2년 이상)은 <strong>공통 30% + 직무 70%</strong>로 ROI·예산·리스크 책임을 평가합니다.
+            </p>
+          </article>
+          <article class="pillar-card">
+            <div class="pillar-num">02</div>
+            <h3>‘서류 미기재’ vs ‘경험 공백’ 분리</h3>
+            <p>
+              5점 이하 저득점 항목을 <strong>서류 미기재</strong>(내용·수치 보완만으로 즉시 점수 상승)와
+              <strong>경험 공백</strong>(신규 경험·결과물 확보 필요)으로 구분해 우선순위를 잡아줍니다.
+            </p>
+          </article>
+          <article class="pillar-card">
+            <div class="pillar-num">03</div>
+            <h3>알파벳 등급 폐지 · 성장 시뮬레이션</h3>
+            <p>
+              자기 효능감을 깎는 S/A/B/C 등급 대신 <strong>서류 준비 상태 진단 문구</strong>와
+              <strong>Now → Step 1 → Step 2 → Step 3</strong> 보완 시 예상 점수 상승 곡선을 제시합니다.
+            </p>
+          </article>
+          <article class="pillar-card">
+            <div class="pillar-num">04</div>
+            <h3>5개 직무 클러스터별 맞춤 가중치</h3>
+            <p>
+              모든 직무에 같은 잣대를 대지 않습니다. 리그 운영, 마케팅·방송, 세일즈·BD, PM·데이터, 공공·교육 등
+              목표 직무 클러스터에 따라 6대 공통 지표의 가중치를 자동 보정합니다.
+            </p>
+          </article>
+        </div>
+
+        <!-- Interactive Weight & Cutline Explorer (Powered by exact H-Index v.5 Excel formulas) -->
+        <div class="weight-explorer">
+          <div class="weight-explorer-head">
+            <div>
+              <span class="eyebrow-tag-dark">H-INDEX v.5 FORMULA EXPLORER</span>
+              <h3>내 트랙과 희망 직무의 평가 가중치 확인하기</h3>
+              <p>트랙과 직무 클러스터를 선택하면 실제 H-INDEX v.5 채점 공식과 6대 공통 지표 비중이 즉시 반영됩니다.</p>
+            </div>
+            <div class="track-toggle" role="group" aria-label="트랙 선택">
+              <button type="button" class="track-btn active" data-track="entry">Entry 트랙 <small>경력 2년 미만</small></button>
+              <button type="button" class="track-btn" data-track="pro">Pro 트랙 <small>경력 2년 이상</small></button>
+            </div>
+          </div>
+
+          <div class="cluster-selector" id="clusterSelector" role="tablist" aria-label="직무 클러스터 선택">
+            <button type="button" class="cluster-tab active" data-cluster="A">A. 리그 운영 / 팀 매니지먼트 / 이벤트</button>
+            <button type="button" class="cluster-tab" data-cluster="B">B. 마케팅 / 콘텐츠 PD / 방송 제작</button>
+            <button type="button" class="cluster-tab" data-cluster="C">C. 스폰서십 세일즈 / BD / AM / 에이전시</button>
+            <button type="button" class="cluster-tab" data-cluster="D">D. MD / 커머스 / 서비스 기획(PM)·데이터</button>
+            <button type="button" class="cluster-tab" data-cluster="E">E. 공공·협회·거버넌스 / 교육·아카데미</button>
+          </div>
+
+          <div class="weight-explorer-body">
+            <div class="weight-bars-col" id="weightBarsContainer">
+              <!-- Populated by app.js -->
+            </div>
+            <div class="formula-summary-col">
+              <div class="formula-box">
+                <span class="formula-label">산출 공식 (100점 만점)</span>
+                <div class="formula-eq" id="formulaEquation">(공통 가중평균 × 6) + (직무 평균 × 4)</div>
+                <div class="formula-split">
+                  <div class="split-bar">
+                    <div class="split-common" id="splitCommonBar" style="width: 60%">공통 60%</div>
+                    <div class="split-job" id="splitJobBar" style="width: 40%">직무 특화 40%</div>
+                  </div>
+                </div>
+              </div>
+              <div class="cutline-box">
+                <span class="formula-label">서류 준비 상태 진단 기준</span>
+                <ul class="cutline-list" id="cutlineList">
+                  <!-- Populated by app.js -->
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Interactive 10-Chapter Report Preview -->
+    <section class="section section-paper" id="preview">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-num-pill"><span>02</span> INSIDE THE REPORT</div>
+          <h2 class="section-title">15~16페이지 <span>실제 리포트 구성</span> 미리보기</h2>
+          <p class="section-subtitle">
+            01번 H-INDEX 역량 지표부터 10번 D-1 Action Item까지, 유료 1:1 컨설팅 수준의 10개 챕터가 한 권의 PDF로 완성됩니다.
+            아래 탭을 눌러 실제 v.5 리포트가 어떤 밀도로 작성되는지 확인해 보세요.
+          </p>
+        </div>
+
+        <div class="preview-shell">
+          <div class="preview-tabs" role="tablist" aria-label="리포트 챕터 미리보기">
+            <button type="button" class="preview-tab active" data-chapter="ch1" role="tab" aria-selected="true">
+              <span class="ch-num">01</span>
+              <span class="ch-label">H-INDEX 지표 & 키워드</span>
+            </button>
+            <button type="button" class="preview-tab" data-chapter="ch2" role="tab" aria-selected="false">
+              <span class="ch-num">02–03</span>
+              <span class="ch-label">SWOT·TOWS & 산업 매칭</span>
+            </button>
+            <button type="button" class="preview-tab" data-chapter="ch3" role="tab" aria-selected="false">
+              <span class="ch-num">04–05</span>
+              <span class="ch-label">성장 시뮬 & 타겟 기업</span>
+            </button>
+            <button type="button" class="preview-tab" data-chapter="ch4" role="tab" aria-selected="false">
+              <span class="ch-num">06–07</span>
+              <span class="ch-label">킬러 문구 & 전문가 컨설팅</span>
+            </button>
+            <button type="button" class="preview-tab" data-chapter="ch5" role="tab" aria-selected="false">
+              <span class="ch-num">08–10</span>
+              <span class="ch-label">10-Slide 포폴 & 3개월 로드맵</span>
+            </button>
+          </div>
+
+          <div class="preview-stage" id="previewStage">
+            <!-- Populated dynamically by app.js with authentic v.5 report styling -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. 2026 Esports 28 Employers Benchmark (Compact Summary — Full DB Inside Report) -->
+    <section class="section section-dark" id="employers">
+      <div class="container">
+        <div class="section-head section-head-dark">
+          <div class="section-num-pill pill-yellow"><span>03</span> 2026 EMPLOYER BENCHMARK</div>
+          <h2 class="section-title">국내 주요 이스포츠 <span>5대 산업군 · 28개사</span> 기준 반영</h2>
+          <p class="section-subtitle">
+            종목사, LCK 전 구단, 플랫폼, 제작·에이전시·미디어, 공공·교육기관까지 2026년 최신 채용 기준을 데이터베이스화했습니다.
+            세부 기업별 매칭 점수와 맞춤 공략 팁은 지원자 이력에 맞춰 리포트 본문에서 공개됩니다.
+          </p>
+        </div>
+
+        <div class="sector-summary-grid">
+          <article class="sector-card">
+            <div class="sector-top">
+              <span class="sector-idx">01</span>
+              <span class="sector-count">6개사</span>
+            </div>
+            <h3>종목사 · 퍼블리셔</h3>
+            <p>글로벌·국내 주요 이스포츠 IP 보유사 및 프랜차이즈·오픈 리그 주관사 채용 기준</p>
+          </article>
+
+          <article class="sector-card">
+            <div class="sector-top">
+              <span class="sector-idx">02</span>
+              <span class="sector-count">10개 구단</span>
+            </div>
+            <h3>프로팀 (LCK)</h3>
+            <p>2026 시즌 최신 네이밍·운영 구조를 반영한 LCK 프랜차이즈 전 구단 직무 기준</p>
+          </article>
+
+          <article class="sector-card">
+            <div class="sector-top">
+              <span class="sector-idx">03</span>
+              <span class="sector-count">2개사</span>
+            </div>
+            <h3>스트리밍 · 플랫폼</h3>
+            <p>자체 리그 제작, 코스트리밍, 팬덤 커뮤니티 생태계를 운영하는 핵심 플랫폼 기준</p>
+          </article>
+
+          <article class="sector-card">
+            <div class="sector-top">
+              <span class="sector-idx">04</span>
+              <span class="sector-count">5개사</span>
+            </div>
+            <h3>대행사 · 에이전시 · 미디어</h3>
+            <p>대회 제작·송출, 대형 오프라인 이벤트, 선수 매니지먼트, 전문 취재 매체 기준</p>
+          </article>
+
+          <article class="sector-card">
+            <div class="sector-top">
+              <span class="sector-idx">05</span>
+              <span class="sector-count">5개 기관</span>
+            </div>
+            <h3>공공 · 협회 · 교육</h3>
+            <p>협회·지자체 상설경기장 공공행정 및 프로 육성·직무 부트캠프 아카데미 기준</p>
+          </article>
+        </div>
+
+        <div class="employer-teaser-bar">
+          <div class="teaser-copy">
+            <span class="teaser-lock">REPORT EXCLUSIVE · 05 타겟 기업 큐레이션</span>
+            <p>
+              28개 기업·기관별 세부 채용 키워드, 지원자 매칭 등급(<strong>매우 적합 · 적합 · 전략권</strong>),
+              그리고 서류·면접 공략 팁은 커리어 리포트 본문에서 개인 맞춤으로 제공됩니다.
+            </p>
+          </div>
+          <a href="#apply" class="btn-primary">내 타겟 기업 진단받기 →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Pricing & Process -->
+    <section class="section section-light" id="pricing">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-num-pill"><span>04</span> PLANS & PROCESS</div>
+          <h2 class="section-title">내 준비 단계에 맞는 <span>리포트 플랜</span> 선택</h2>
+          <p class="section-subtitle">
+            서류 합격을 위한 15~16페이지 정밀 커리어 리포트 단독 플랜과, 현업 전문가 1:1 상담 및 재채점까지 포함된 집중 패키지 중 선택할 수 있습니다.
+          </p>
+        </div>
+
+        <div class="pricing-grid">
+          <!-- Tier 1: Premium (Featured) -->
+          <div class="pricing-card pricing-featured">
+            <div class="featured-ribbon">MOST POPULAR · 런칭 프로모션</div>
+            <div class="pricing-top">
+              <span class="plan-badge badge-yellow">PREMIUM · v.5 풀 리포트</span>
+              <h3>정밀 커리어 리포트 v.5</h3>
+              <p class="plan-desc">서류 통과를 목표로 하는 취준생·이직자를 위한 15~16페이지 10개 챕터 완전판 리포트.</p>
+              <div class="plan-price">
+                <span class="price-strike">₩19,900</span>
+                <span class="price-main">₩9,900</span>
+                <span class="price-unit">/ 15~16p PDF</span>
+              </div>
+            </div>
+            <ul class="plan-features">
+              <li><span class="check-ok">✓</span> <strong>01~03</strong> H-INDEX 공통 6대 + 직무 특화 + 키워드 매칭률</li>
+              <li><span class="check-ok">✓</span> <strong>04</strong> 결과 세부 분석 & <strong>성장 시뮬레이션 (Now→Step 3)</strong></li>
+              <li><span class="check-ok">✓</span> <strong>05</strong> 28개사 DB 기반 타겟 기업 큐레이션 & 공략 팁</li>
+              <li><span class="check-ok">✓</span> <strong>06</strong> <strong>이력서 킬러 문구 엔지니어링 (Before & After)</strong></li>
+              <li><span class="check-ok">✓</span> <strong>07</strong> 전문가 컨설팅 & 면접관 Red Flag 선제 방어</li>
+              <li><span class="check-ok">✓</span> <strong>08~10</strong> 10-Slide 포트폴리오 · 3개월 로드맵 · D-1 Action</li>
+            </ul>
+            <button type="button" class="btn-primary plan-select-btn" data-plan="premium">프리미엄 리포트 신청하기</button>
+          </div>
+
+          <!-- Tier 2: Report + 1:1 Consultation -->
+          <div class="pricing-card">
+            <div class="pricing-top">
+              <span class="plan-badge">PRO COACHING · 1:1 집중</span>
+              <h3>리포트 + 1:1 전문가 상담</h3>
+              <p class="plan-desc">정밀 리포트 결과를 바탕으로 이스포츠 현업 전문가와 1:1로 서류·면접 전략을 완성합니다.</p>
+              <div class="plan-price">
+                <span class="price-main">₩39,900</span>
+                <span class="price-unit">/ 리포트 + 40분 상담</span>
+              </div>
+            </div>
+            <ul class="plan-features">
+              <li><span class="check-ok">✓</span> <strong>Premium 정밀 리포트 v.5</strong> 전체 10개 챕터 포함</li>
+              <li><span class="check-ok">✓</span> 이스포츠 현업 전문가 <strong>1:1 화상 상담 40분</strong></li>
+              <li><span class="check-ok">✓</span> 타겟 기업 실전 서류·포트폴리오 라이브 리뷰</li>
+              <li><span class="check-ok">✓</span> 면접관 공격 지점(Red Flag) 모의 질의응답</li>
+              <li><span class="check-ok">✓</span> <strong>수정 이력서 1회 재채점</strong> (H-INDEX 상승 검증)</li>
+              <li><span class="check-ok">✓</span> 우선 분석 배정 (영업일 48시간 이내 발송)</li>
+            </ul>
+            <button type="button" class="btn-outline-light plan-select-btn" data-plan="coaching">리포트 + 1:1 상담 신청</button>
+          </div>
+        </div>
+
+        <!-- 4-Step Process -->
+        <div class="process-strip">
+          <div class="process-step">
+            <span class="step-idx">STEP 01</span>
+            <h4>신청서 & 서류 제출</h4>
+            <p>목표 트랙·직무 선택 후 이력서(PDF/DOCX)와 포트폴리오를 업로드합니다.</p>
+          </div>
+          <div class="process-step">
+            <span class="step-idx">STEP 02</span>
+            <h4>H-INDEX v.5 정밀 채점</h4>
+            <p>공통 6대 지표와 직무 특화 지표, 28개사 키워드 DB를 기준으로 객관적 근거를 채점합니다.</p>
+          </div>
+          <div class="process-step">
+            <span class="step-idx">STEP 03</span>
+            <h4>현업 기준 전략·문구 설계</h4>
+            <p>Before & After STAR 재작성, Red Flag 방어, 10-Slide 포폴과 3개월 로드맵을 구성합니다.</p>
+          </div>
+          <div class="process-step">
+            <span class="step-idx">STEP 04</span>
+            <h4>PDF 발송 & 정비 시작</h4>
+            <p>영업일 2~3일 내 이메일로 고해상도 PDF 리포트를 받아 즉시 D-1 Action을 실행합니다.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Multi-Step Career Report Application Form -->
+    <section class="section section-paper apply-section" id="apply">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-num-pill"><span>05</span> APPLY NOW</div>
+          <h2 class="section-title">한타지지 커리어 리포트 <span>신청하기</span></h2>
+          <p class="section-subtitle">
+            약 3분이면 신청이 완료됩니다. 제출하신 정보는 오직 H-INDEX v.5 정밀 분석과 맞춤형 리포트 작성에만 사용됩니다.
+          </p>
+        </div>
+
+        <div class="apply-layout">
+          <!-- Left: 4-Step Guided Wizard -->
+          <div class="wizard-card">
+            <!-- Stepper -->
+            <div class="wizard-stepper" aria-label="신청 단계">
+              <button type="button" class="step-dot active" data-goto-step="1">
+                <span class="dot-num">01</span>
+                <span class="dot-text">플랜·기본정보</span>
+              </button>
+              <div class="step-line"></div>
+              <button type="button" class="step-dot" data-goto-step="2">
+                <span class="dot-num">02</span>
+                <span class="dot-text">트랙·목표직무</span>
+              </button>
+              <div class="step-line"></div>
+              <button type="button" class="step-dot" data-goto-step="3">
+                <span class="dot-num">03</span>
+                <span class="dot-text">서류·고민사항</span>
+              </button>
+              <div class="step-line"></div>
+              <button type="button" class="step-dot" data-goto-step="4">
+                <span class="dot-num">04</span>
+                <span class="dot-text">최종 확인</span>
+              </button>
+            </div>
+
+            <form id="careerApplicationForm" novalidate>
+              <!-- STEP 1 -->
+              <div class="wizard-panel active" data-step="1">
+                <div class="panel-header">
+                  <h3>Step 01. 리포트 플랜 및 신청자 정보</h3>
+                  <p>리포트를 수령하실 이메일 주소를 정확히 입력해 주세요.</p>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label">신청 플랜 선택 <span class="req">*</span></label>
+                  <div class="radio-card-grid cols-2" id="planRadioGrid">
+                    <label class="radio-card">
+                      <input type="radio" name="plan" value="premium" checked />
+                      <div class="radio-card-body">
+                        <span class="rc-badge">추천</span>
+                        <span class="rc-title">정밀 커리어 리포트 v.5</span>
+                        <span class="rc-price">₩9,900 (15~16p 풀 리포트 PDF)</span>
+                      </div>
+                    </label>
+                    <label class="radio-card">
+                      <input type="radio" name="plan" value="coaching" />
+                      <div class="radio-card-body">
+                        <span class="rc-title">리포트 + 1:1 전문가 상담</span>
+                        <span class="rc-price">₩39,900 (리포트 + 40분 상담 + 1회 재채점)</span>
+                      </div>
+                    </label>
+                  </div>
+                </div>
+
+                <div class="form-row-2">
+                  <div class="form-group">
+                    <label for="applicantName" class="form-label">성함 <span class="req">*</span></label>
+                    <input type="text" id="applicantName" name="name" class="form-input" placeholder="예: 김한타" required />
+                    <span class="field-error" id="err-name"></span>
+                  </div>
+                  <div class="form-group">
+                    <label for="applicantPhone" class="form-label">연락처 <span class="req">*</span></label>
+                    <input type="tel" id="applicantPhone" name="phone" class="form-input" placeholder="010-0000-0000" required />
+                    <span class="field-error" id="err-phone"></span>
+                  </div>
+                </div>
+
+                <div class="form-row-2">
+                  <div class="form-group">
+                    <label for="applicantEmail" class="form-label">리포트 수령 이메일 <span class="req">*</span></label>
+                    <input type="email" id="applicantEmail" name="email" class="form-input" placeholder="example@email.com" required />
+                    <span class="field-error" id="err-email"></span>
+                  </div>
+                  <div class="form-group">
+                    <label for="cafeNickname" class="form-label">한타지지 카페 닉네임 <span class="opt">(선택)</span></label>
+                    <input type="text" id="cafeNickname" name="cafeNickname" class="form-input" placeholder="네이버 카페 활동 시 기재" />
+                  </div>
+                </div>
+              </div>
+
+              <!-- STEP 2 -->
+              <div class="wizard-panel" data-step="2">
+                <div class="panel-header">
+                  <h3>Step 02. 평가 트랙 및 목표 직무 설정</h3>
+                  <p>H-INDEX v.5 가중치와 28개사 기업 매칭을 정확하게 산출하기 위한 핵심 항목입니다.</p>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label">H-INDEX 평가 트랙 <span class="req">*</span></label>
+                  <div class="radio-card-grid cols-2">
+                    <label class="radio-card">
+                      <input type="radio" name="track" value="Entry" checked />
+                      <div class="radio-card-body">
+                        <span class="rc-title">Entry 트랙 (신입·인턴)</span>
+                        <span class="rc-desc">유관 정규직 경력 2년 미만 · 공통 60% + 직무 40%</span>
+                      </div>
+                    </label>
+                    <label class="radio-card">
+                      <input type="radio" name="track" value="Pro" />
+                      <div class="radio-card-body">
+                        <span class="rc-title">Pro 트랙 (주니어~경력)</span>
+                        <span class="rc-desc">유관 정규직·리드 2년 이상 · 공통 30% + 직무 70%</span>
+                      </div>
+                    </label>
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label">희망 산업군 <span class="req">*</span> <span class="opt">(복수 선택 가능)</span></label>
+                  <div class="chip-checkbox-group" id="industryCheckGroup">
+                    <label class="chip-check"><input type="checkbox" name="industries" value="종목사" checked /><span>종목사 (라이엇·크래프톤 등)</span></label>
+                    <label class="chip-check"><input type="checkbox" name="industries" value="프로팀" checked /><span>프로팀 (LCK 10개 구단)</span></label>
+                    <label class="chip-check"><input type="checkbox" name="industries" value="플랫폼" /><span>플랫폼 (SOOP·치지직)</span></label>
+                    <label class="chip-check"><input type="checkbox" name="industries" value="대행사·에이전시·미디어" /><span>대행사·제작사·에이전시·미디어</span></label>
+                    <label class="chip-check"><input type="checkbox" name="industries" value="공공·협회·교육" /><span>공공·협회·교육 (KeSPA·GGA 등)</span></label>
+                  </div>
+                  <span class="field-error" id="err-industries"></span>
+                </div>
+
+                <div class="form-row-2">
+                  <div class="form-group">
+                    <label for="primaryCluster" class="form-label">1순위 희망 직무 클러스터 <span class="req">*</span></label>
+                    <select id="primaryCluster" name="primaryCluster" class="form-select" required>
+                      <option value="">직무 클러스터를 선택하세요</option>
+                      <option value="A. 리그 운영 / 팀 매니지먼트 / 이벤트">A. 리그 운영 / 팀 매니지먼트 / 이벤트</option>
+                      <option value="B. 마케팅 / 콘텐츠 PD / 방송·진행">B. 마케팅 / 콘텐츠 PD / 방송·진행</option>
+                      <option value="C. 스폰서십 세일즈 / BD / AM / 에이전시">C. 스폰서십 세일즈 / BD / AM / 에이전시</option>
+                      <option value="D. MD / 커머스 / 서비스 기획(PM)·데이터">D. MD / 커머스 / 서비스 기획(PM)·데이터</option>
+                      <option value="E. 공공·협회·거버넌스 / 교육·아카데미">E. 공공·협회·거버넌스 / 교육·아카데미</option>
+                    </select>
+                    <span class="field-error" id="err-primaryCluster"></span>
+                  </div>
+                  <div class="form-group">
+                    <label for="targetRoleDetail" class="form-label">세부 희망 직무 <span class="req">*</span></label>
+                    <input type="text" id="targetRoleDetail" name="targetRoleDetail" class="form-input" placeholder="예: 프로팀 팬 마케터 / 이스포츠 아나운서 / 리그 어드민" required />
+                    <span class="field-error" id="err-targetRoleDetail"></span>
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label">목표 기업·기관 <span class="opt">(최대 3곳 선택 또는 직접 입력)</span></label>
+                  <div class="target-company-chips" id="targetCompanyChips">
+                    <!-- Popular companies quick-pick chips rendered by app.js -->
+                  </div>
+                  <input type="text" id="customTargetCompanies" name="customTargetCompanies" class="form-input mt-sm" placeholder="리스트에 없는 희망 기업이 있다면 추가로 입력해 주세요" />
+                </div>
+
+                <div class="form-row-2">
+                  <div class="form-group">
+                    <label for="mainGame" class="form-label">주력 게임 종목 <span class="opt">(선택)</span></label>
+                    <input type="text" id="mainGame" name="mainGame" class="form-input" placeholder="예: LoL, 발로란트, 배틀그라운드, 오버워치2" />
+                  </div>
+                  <div class="form-group">
+                    <label for="gameProfile" class="form-label">최고 티어 · 누적 플레이 · 전적 링크 <span class="opt">(선택)</span></label>
+                    <input type="text" id="gameProfile" name="gameProfile" class="form-input" placeholder="예: LoL 다이아4 / 2,000h / op.gg 링크" />
+                  </div>
+                </div>
+              </div>
+
+              <!-- STEP 3 -->
+              <div class="wizard-panel" data-step="3">
+                <div class="panel-header">
+                  <h3>Step 03. 서류 업로드 및 고민 사항</h3>
+                  <p>제출하신 이력서·포트폴리오를 기반으로 객관적인 H-INDEX 채점과 Before & After 문구 수정을 진행합니다.</p>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label">이력서 / 자기소개서 업로드 <span class="req">*</span></label>
+                  <div class="upload-dropzone" id="resumeDropzone">
+                    <input type="file" id="resumeFile" accept=".pdf,.doc,.docx,.hwp" hidden />
+                    <div class="dropzone-icon">
+                      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+                    </div>
+                    <p class="dropzone-title">이력서 파일을 드래그하거나 <strong>클릭하여 선택</strong>하세요</p>
+                    <p class="dropzone-sub">PDF 권장 · DOCX, HWP 지원 (최대 20MB)</p>
+                  </div>
+                  <div class="uploaded-file-list" id="resumeFileList"></div>
+                  <span class="field-error" id="err-resume"></span>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label">포트폴리오 · 쇼릴 파일 또는 링크 <span class="opt">(선택)</span></label>
+                  <div class="upload-dropzone upload-dropzone-sm" id="portfolioDropzone">
+                    <input type="file" id="portfolioFile" accept=".pdf,.pptx,.zip" hidden />
+                    <p class="dropzone-title">포트폴리오 파일 추가 <strong>(선택, PDF/PPTX, 최대 50MB)</strong></p>
+                  </div>
+                  <div class="uploaded-file-list" id="portfolioFileList"></div>
+                  <input type="url" id="portfolioUrl" name="portfolioUrl" class="form-input mt-sm" placeholder="Notion, YouTube 쇼릴, Behance, Google Drive 링크 등 (https://...)" />
+                </div>
+
+                <!-- Self-Check Box (Prevents '서류 미기재' penalty!) -->
+                <div class="self-check-card">
+                  <div class="self-check-head">
+                    <span class="yellow-pill-xs">v.5 서류 미기재 방지 팁</span>
+                    <span>제출 전 아래 항목이 서류에 담겨 있는지 확인하면 더 정확한 진단을 받을 수 있습니다.</span>
+                  </div>
+                  <div class="self-check-items">
+                    <label><input type="checkbox" name="selfCheck" value="숫자/성과 지표 기재" /> 진행 횟수·조회수·참가자 수 등 숫자 근거 포함</label>
+                    <label><input type="checkbox" name="selfCheck" value="게임 이력/전적 기재" /> 주력 종목·티어·시청 리그 등 게이머 정체성 기재</label>
+                    <label><input type="checkbox" name="selfCheck" value="결과물 링크 첨부" /> 영상 쇼릴·기획서·SNS 채널 등 확인 가능한 링크 첨부</label>
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label for="concerns" class="form-label">가장 고민되는 점 / 집중 점검 요청 사항 <span class="opt">(선택)</span></label>
+                  <textarea id="concerns" name="concerns" rows="4" class="form-textarea" placeholder="예: 타 산업 경력 공백을 이스포츠 직무와 어떻게 연결해야 할지 고민입니다. / 포트폴리오를 10장으로 어떻게 구성하면 좋을지 알고 싶습니다."></textarea>
+                </div>
+              </div>
+
+              <!-- STEP 4 -->
+              <div class="wizard-panel" data-step="4">
+                <div class="panel-header">
+                  <h3>Step 04. 신청 내용 최종 확인</h3>
+                  <p>입력하신 내용을 확인한 뒤 신청을 완료해 주세요.</p>
+                </div>
+
+                <div class="review-summary-box" id="finalReviewSummary">
+                  <!-- Populated dynamically when entering Step 4 -->
+                </div>
+
+                <div class="consent-box">
+                  <label class="consent-item">
+                    <input type="checkbox" id="agreePrivacy" required />
+                    <span><strong>[필수]</strong> 개인정보 수집·이용 및 제출 서류 분석(발송 완료 후 30일 이내 파기)에 동의합니다.</span>
+                  </label>
+                  <label class="consent-item">
+                    <input type="checkbox" id="agreePrinciple" required />
+                    <span><strong>[필수]</strong> H-INDEX 점수는 제출된 서류에서 객관적으로 확인 가능한 근거만을 기준으로 산출됨을 이해했습니다.</span>
+                  </label>
+                  <span class="field-error" id="err-consent"></span>
+                </div>
+              </div>
+
+              <!-- Wizard Navigation Buttons -->
+              <div class="wizard-footer">
+                <button type="button" class="btn-outline-light" id="prevStepBtn" hidden>← 이전 단계</button>
+                <div class="wizard-footer-right">
+                  <button type="button" class="btn-primary" id="nextStepBtn">다음 단계 →</button>
+                  <button type="submit" class="btn-primary btn-submit" id="submitAppBtn" hidden>커리어 리포트 신청 완료</button>
+                </div>
+              </div>
+            </form>
+
+            <!-- Success State (Shown after form submission) -->
+            <div class="success-panel" id="applicationSuccessPanel" hidden>
+              <div class="success-badge">APPLICATION RECEIVED</div>
+              <h3 class="success-title">커리어 리포트 신청이 정상 접수되었습니다</h3>
+              <p class="success-sub">
+                접수 번호 <strong class="mono-code" id="receiptCode">HTG-2026-0000</strong>으로 등록되었습니다.
+                영업일 기준 2~3일 이내에 <strong id="receiptEmail"></strong>로 맞춤형 PDF 리포트를 발송해 드립니다.
+              </p>
+
+              <div class="receipt-card" id="receiptDetails">
+                <!-- Populated on submit -->
+              </div>
+
+              <div class="next-guidance-card" id="nextGuidanceCard" hidden>
+                <div class="ng-head">
+                  <span class="yellow-pill-xs">NEXT STEPS · 진행 안내</span>
+                  <strong>신청 접수 후 이렇게 진행됩니다</strong>
+                </div>
+                <ol class="ng-list" id="nextGuidanceList"></ol>
+                <div class="ng-auto-status" id="autoNotifyStatus" hidden></div>
+              </div>
+
+              <div class="success-actions">
+                <button type="button" class="btn-primary" id="downloadReceiptBtn">신청 접수증(JSON) 저장</button>
+                <button type="button" class="btn-outline-light" id="viewAllAppsBtn">실시간 진행 현황 조회</button>
+                <button type="button" class="btn-ghost-dark" id="resetFormBtn">새 신청서 작성</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Live Application Summary & Guarantee Sidebar -->
+          <aside class="apply-sidebar">
+            <div class="summary-sticky">
+              <div class="summary-card-dark">
+                <span class="summary-eyebrow">LIVE APPLICATION SUMMARY</span>
+                <h4 id="sidePlanName">정밀 커리어 리포트 v.5</h4>
+                <div class="summary-price-row">
+                  <span id="sidePlanPrice">₩9,900</span>
+                  <small id="sidePlanNote">15~16p 풀 리포트 PDF</small>
+                </div>
+
+                <dl class="summary-dl">
+                  <div>
+                    <dt>평가 트랙</dt>
+                    <dd id="sideTrack">Entry 트랙 (공통 60% · 직무 40%)</dd>
+                  </div>
+                  <div>
+                    <dt>희망 산업군</dt>
+                    <dd id="sideIndustries">종목사, 프로팀</dd>
+                  </div>
+                  <div>
+                    <dt>1순위 클러스터</dt>
+                    <dd id="sideCluster">미선택</dd>
+                  </div>
+                  <div>
+                    <dt>첨부 서류</dt>
+                    <dd id="sideFiles">이력서 미첨부</dd>
+                  </div>
+                </dl>
+
+                <div class="summary-includes">
+                  <p>포함되는 핵심 진단 항목</p>
+                  <ul id="sideIncludesList">
+                    <li>H-INDEX 6대 공통 + 직무 특화 지표</li>
+                    <li>성장 시뮬레이션 (Now → Step 3)</li>
+                    <li>28개사 기반 타겟 기업 큐레이션</li>
+                    <li>이력서 Before & After STAR 수정</li>
+                    <li>10-Slide 포폴 · 3개월 로드맵 · D-1</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="guarantee-card">
+                <h5>안심 서류 보안 및 검수 약속</h5>
+                <ul>
+                  <li>제출된 이력서·포트폴리오는 진단 외 용도로 절대 사용되지 않습니다.</li>
+                  <li>단순 자동 텍스트가 아닌, H-INDEX v.5 루브릭과 28개사 DB 기반으로 정밀 검수합니다.</li>
+                  <li>문의: <a href="mailto:hantaggesports@gmail.com">hantaggesports@gmail.com</a></li>
+                </ul>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. FAQ Section -->
+    <section class="section section-light" id="faq">
+      <div class="container container-narrow">
+        <div class="section-head">
+          <div class="section-num-pill"><span>06</span> FAQ</div>
+          <h2 class="section-title">자주 묻는 질문</h2>
+        </div>
+
+        <div class="faq-list" id="faqList">
+          <details class="faq-item" open>
+            <summary>포트폴리오가 없거나 이력서 한 장뿐이어도 신청할 수 있나요?</summary>
+            <div class="faq-body">
+              네, 가능합니다. H-INDEX v.5는 제출된 서류에서 객관적으로 확인되는 근거만을 기준으로 채점하며,
+              경험은 있지만 서류에 빠진 항목은 <strong>‘서류 미기재’</strong>로, 아직 결과물이 없는 항목은 <strong>‘경험 공백’</strong>으로 분리해 진단합니다.
+              또한 08장 <strong>10-Slide 포트폴리오 구성 전략</strong>을 통해 어떤 순서와 자료로 포트폴리오를 만들면 좋을지 청사진까지 제공합니다.
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary>Entry 트랙과 Pro 트랙은 어떻게 구분해서 신청해야 하나요?</summary>
+            <div class="faq-body">
+              <strong>Entry 트랙</strong>은 이스포츠 또는 유관 직무 정규직 경력이 <strong>2년 미만</strong>인 대학생·신입·인턴·취업준비생 대상이며
+              공통 역량 60% + 직무 특화 40%로 산출됩니다.
+              <strong>Pro 트랙</strong>은 유관 정규직 또는 리드 경력 <strong>2년 이상</strong>의 주니어~경력 이직자 대상이며
+              공통 역량 30% + 직무 특화 70%로 비즈니스 임팩트(ROI·예산·리스크 책임)를 중심으로 평가합니다.
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary>기존 v.4와 달라진 H-INDEX v.5의 핵심 변화는 무엇인가요?</summary>
+            <div class="faq-body">
+              v.5(2026-12 최신 개정)에서는 고객에게 성적표처럼 느껴지던 알파벳 등급(S/A/B/C/D)을 폐지하고,
+              <strong>100점 만점 점수 + 트랙별 서류 준비 상태 진단 문구</strong>로 전환했습니다.
+              또한 저득점 원인을 ‘서류 미기재’와 ‘경험 공백’으로 이원화하고, 단계별 보완 시 점수가 얼마나 오르는지 보여주는
+              <strong>H-INDEX 성장 시뮬레이션(Now → Step 1 → Step 2 → Step 3)</strong>이 추가되었습니다.
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary>리포트는 언제, 어떤 형식으로 받아볼 수 있나요?</summary>
+            <div class="faq-body">
+              신청 완료 후 <strong>영업일 기준 2~3일 이내</strong>(Pro Coaching 패키지는 48시간 이내 우선 배정)에
+              신청서에 입력하신 이메일로 고해상도 PDF 파일(Premium 기준 15~16페이지)을 발송해 드립니다.
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary>제출한 이력서와 포트폴리오의 개인정보는 안전하게 관리되나요?</summary>
+            <div class="faq-body">
+              제출하신 모든 서류와 연락처는 오직 한타지지 커리어 리포트 분석 및 발송 목적으로만 사용되며,
+              외부 공유나 무단 활용을 엄격히 금지합니다. 리포트 발송 완료 후 30일 이내에 안전하게 파기됩니다.
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Closing Editorial Dark Footer (Inspired by v.5 PDF Page 16 Back Cover) -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-hero-quote">
+        <svg class="footer-stacked-logo" viewBox="0 0 88 74" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="한타지지 심볼">
+          <!-- 한 -->
+          <path d="M16 4V9M4 10H28M16 14C10 14 6.5 16.3 6.5 19.5C6.5 22.7 10 25 16 25C22 25 25.5 22.7 25.5 19.5C25.5 16.3 22 14 16 14ZM33 4V29M33 16.5H39M10 29V36H35" stroke="currentColor" stroke-width="2.2" stroke-linecap="square"/>
+          <!-- 타 -->
+          <path d="M47 8H67M47 17H65M47 8V26.5C47 28 48 29 50 29H68M75 4V36M75 18H83" stroke="currentColor" stroke-width="2.2" stroke-linecap="square"/>
+          <!-- 지 -->
+          <path d="M8 46H32M20 46L8 70M20 46L32 70M39 42V71" stroke="currentColor" stroke-width="2.2" stroke-linecap="square"/>
+          <!-- 지 -->
+          <path d="M49 46H73M61 46L49 70M61 46L73 70M80 42V71" stroke="currentColor" stroke-width="2.2" stroke-linecap="square"/>
+        </svg>
+        <p class="footer-slogan">“성공적인 한타는<br />철저한 정비에서 시작됩니다.”</p>
+        <div class="footer-yellow-rule"></div>
+        <p class="footer-sub-copy">
+          제안드린 전략에 따라 이력서 수정 후, 당신의 H-INDEX 점수와 서류 경쟁력이 얼마나 상승했는지 확인해 보세요.<br />
+          변화된 수치가 당신의 합격을 증명할 것입니다. 한타지지는 여러분을 항상 응원합니다.
+        </p>
+        <a href="#apply" class="btn-primary mt-md">지금 커리어 리포트 신청하기 →</a>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-brand-meta">
+          <strong>한타지지 (Hanta.gg)</strong> · 취업을 꿈꾸는 e스포츠 인재들의 가장 확실한 디딤돌
+        </div>
+        <div class="footer-links">
+          <a href="https://hanta.gg" target="_blank" rel="noopener noreferrer">hanta.gg</a>
+          <a href="https://cafe.naver.com/hantagg" target="_blank" rel="noopener noreferrer">Naver Cafe · 한타지지</a>
+          <a href="mailto:hantaggesports@gmail.com">hantaggesports@gmail.com</a>
+          <a href="./admin.html" class="footer-admin-link">운영자 안내 센터 ↗</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Application Lookup Modal -->
+  <div class="modal-backdrop" id="lookupModal" hidden aria-modal="true" role="dialog" aria-labelledby="lookupModalTitle">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span class="eyebrow-tag-dark">APPLICATION HISTORY</span>
+          <h3 id="lookupModalTitle">커리어 리포트 신청 내역 조회</h3>
+        </div>
+        <button type="button" class="modal-close" id="closeLookupBtn" aria-label="닫기">×</button>
+      </div>
+      <div class="modal-body" id="lookupModalBody">
+        <form id="lookupSearchForm" class="lookup-search-bar">
+          <input type="text" id="lookupQueryInput" class="form-input" placeholder="접수 번호 (예: HTG-2026-1234) 또는 신청 이메일 입력" />
+          <button type="submit" class="btn-primary-sm">실시간 조회</button>
+        </form>
+        <div id="lookupLiveResults"></div>
+        <div id="lookupLocalHistory"></div>
+      </div>
+      <div class="modal-footer">
+        <a href="./admin.html" class="btn-ghost-dark btn-sm">운영자 안내 센터 ↗</a>
+        <button type="button" class="btn-outline-light btn-sm" id="exportAllAppsBtn">내역 CSV 내보내기</button>
+        <button type="button" class="btn-primary-sm" id="closeLookupFooterBtn">닫기</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
