@@ -67,6 +67,8 @@
   function showAuthGate(errorMsg = "") {
     document.getElementById("authGate").hidden = false;
     document.getElementById("adminMain").hidden = true;
+    document.getElementById("exportCsvBtn").hidden = true;
+    document.getElementById("openSettingsBtn").hidden = true;
     document.getElementById("logoutBtn").hidden = true;
     document.getElementById("authError").textContent = errorMsg;
   }
@@ -74,6 +76,8 @@
   function showDashboard() {
     document.getElementById("authGate").hidden = true;
     document.getElementById("adminMain").hidden = false;
+    document.getElementById("exportCsvBtn").hidden = false;
+    document.getElementById("openSettingsBtn").hidden = false;
     document.getElementById("logoutBtn").hidden = false;
     document.getElementById("authError").textContent = "";
   }
