@@ -258,7 +258,22 @@
           </div>
 
           <div class="settings-section">
-            <h4>2. 신규 신청 실시간 운영팀 알림 (Discord / Slack Webhook)</h4>
+            <h4>2. 휴대폰 실시간 푸시 알림 (무료 ntfy 앱)</h4>
+            <div class="form-group">
+              <label class="form-label" for="cfgNtfyTopic">ntfy 구독 토픽 이름 (앱에서 이 이름으로 구독하세요)</label>
+              <div class="input-with-btn">
+                <input type="text" id="cfgNtfyTopic" class="form-input" placeholder="예: hantagg-career-2612-x8k4" />
+                <button type="button" class="btn-outline-light btn-sm" id="testNtfyBtn">휴대폰 푸시 테스트</button>
+              </div>
+            </div>
+            <label class="consent-item">
+              <input type="checkbox" id="cfgAutoNtfy" />
+              <span>신규 신청이 들어오면 즉시 휴대폰(ntfy 앱)으로 실시간 푸시 알림을 발송합니다.</span>
+            </label>
+          </div>
+
+          <div class="settings-section">
+            <h4>3. 신규 신청 실시간 운영팀 알림 (Discord / Slack Webhook)</h4>
             <div class="form-group">
               <label class="form-label" for="cfgWebhookUrl">Webhook URL</label>
               <div class="input-with-btn">
@@ -273,7 +288,7 @@
           </div>
 
           <div class="settings-section">
-            <h4>3. 신청자·운영자 자동 이메일 발송 (Gmail SMTP)</h4>
+            <h4>4. 신청자·운영자 자동 이메일 발송 (Gmail)</h4>
             <div class="form-row-2">
               <div class="form-group">
                 <label class="form-label" for="cfgSmtpHost">SMTP 호스트</label>
@@ -305,7 +320,7 @@
           </div>
 
           <div class="settings-section">
-            <h4>4. 운영자 비밀번호 변경</h4>
+            <h4>5. 운영자 비밀번호 변경</h4>
             <div class="input-with-btn">
               <input type="password" id="cfgNewAdminPassword" class="form-input" placeholder="새 비밀번호 (6자 이상 입력 후 변경 클릭)" />
               <button type="button" class="btn-outline-light btn-sm" id="changePasswordBtn">비밀번호 변경</button>
