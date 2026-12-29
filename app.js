@@ -631,6 +631,7 @@
   document.querySelectorAll(".plan-select-btn").forEach((btn) => {
     btn.addEventListener("click", () => {
       const plan = btn.dataset.plan;
+      if (!plan || !PLAN_INFO[plan]) return;
       const radio = document.querySelector(`input[name="plan"][value="${plan}"]`);
       if (radio) {
         radio.checked = true;
