@@ -145,11 +145,11 @@
 
   const PLAN_INFO = {
     premium: {
-      name: "정밀 커리어 리포트 v.5",
+      name: "한타지지 커리어 리포트",
       price: "₩9,900",
       note: "15~16p 풀 리포트 PDF (정가 ₩19,900)",
       includes: [
-        "H-INDEX 6대 공통 + 직무 특화 지표 & 키워드 매칭",
+        "6대 공통 + 직무 특화 역량 진단 & 키워드 매칭",
         "성장 시뮬레이션 (Now → Step 1 → Step 2 → Step 3)",
         "28개사 DB 기반 타겟 기업 큐레이션 & 공략 팁",
         "이력서 Before & After STAR 킬러 문구 재작성",
@@ -157,14 +157,14 @@
       ]
     },
     coaching: {
-      name: "리포트 + 1:1 전문가 상담",
+      name: "커리어 리포트 + 1:1 전문가 상담",
       price: "₩39,900",
       note: "풀 리포트 + 40분 1:1 상담 + 1회 재채점",
       includes: [
-        "정밀 커리어 리포트 v.5 전체 10개 챕터 포함",
+        "한타지지 커리어 리포트 전체 10개 챕터 포함",
         "이스포츠 현업 전문가 1:1 화상 상담 40분",
         "Red Flag 면접 공격 지점 실전 모의 질의응답",
-        "수정 이력서 1회 재채점 (H-INDEX 상승 검증)",
+        "수정 이력서 1회 재채점 (역량 점수 상승 검증)",
         "영업일 48시간 이내 우선 배정 발송"
       ]
     }
@@ -365,8 +365,8 @@
   const PREVIEW_CHAPTERS = {
     ch1: `
       <div class="pdf-page-header">
-        <div class="pdf-ch-badge"><span>01</span> H-INDEX 역량 지표 & 키워드 매칭률</div>
-        <span class="pdf-meta">Hanta.gg Career Report · p.03–05</span>
+        <div class="pdf-ch-badge"><span>01</span> 6대 역량 지표 & 키워드 매칭률</div>
+        <span class="pdf-meta">한타지지 커리어 리포트 · p.03–05</span>
       </div>
       <div class="pdf-two-col">
         <div>
@@ -475,13 +475,13 @@
     `,
     ch3: `
       <div class="pdf-page-header">
-        <div class="pdf-ch-badge"><span>04–05</span> H-INDEX 성장 시뮬레이션 & 타겟 기업 큐레이션</div>
-        <span class="pdf-meta">Hanta.gg Career Report · p.08–10</span>
+        <div class="pdf-ch-badge"><span>04–05</span> 역량 성장 시뮬레이션 & 타겟 기업 큐레이션</div>
+        <span class="pdf-meta">한타지지 커리어 리포트 · p.08–10</span>
       </div>
       <div class="pdf-two-col">
         <div>
           <div class="pdf-box" style="margin-bottom:14px;">
-            <h4 class="pdf-box-title">H-INDEX 성장 시뮬레이션 (단계별 보완 효과)</h4>
+            <h4 class="pdf-box-title">역량 성장 시뮬레이션 (단계별 보완 효과)</h4>
             <svg viewBox="0 0 420 155" style="width:100%; height:auto; display:block;" aria-label="성장 시뮬레이션 차트">
               <line x1="35" y1="25" x2="395" y2="25" stroke="#e4e4de" stroke-width="1"/>
               <line x1="35" y1="60" x2="395" y2="60" stroke="#e4e4de" stroke-width="1"/>
@@ -564,7 +564,7 @@
       </div>
       <div class="slides-grid-preview">
         <div class="slide-mini"><strong>SLIDE 01</strong><h5>표지 · 한 줄 포지셔닝</h5>숫자 3개 + 쇼릴 QR</div>
-        <div class="slide-mini"><strong>SLIDE 02</strong><h5>H-INDEX 역량 요약</h5>6대 지표 레이더 시각화</div>
+        <div class="slide-mini"><strong>SLIDE 02</strong><h5>6대 역량 진단 요약</h5>핵심 지표 레이더 시각화</div>
         <div class="slide-mini"><strong>SLIDE 03</strong><h5>대표 쇼릴·결과물</h5>핵심 3종 링크·캡처</div>
         <div class="slide-mini"><strong>SLIDE 04–06</strong><h5>핵심 경력 3장</h5>강점 지표 집중 배정</div>
         <div class="slide-mini"><strong>SLIDE 07–10</strong><h5>약점 보완·로드맵</h5>큐카드·전적·입사 후 1년</div>
