@@ -206,33 +206,33 @@
 
     let html = "";
 
-    // Grid polygons
+    // Grid polygons (refined dark graphite theme)
     levels.forEach((lvl) => {
       const pts = metrics.map((_, i) => pt(i, lvl).map((n) => n.toFixed(1)).join(",")).join(" ");
-      html += `<polygon points="${pts}" fill="none" stroke="#d5d5ce" stroke-width="${lvl === 10 ? 1.2 : 0.8}" />`;
+      html += `<polygon points="${pts}" fill="none" stroke="rgba(255,255,255,${lvl === 10 ? 0.16 : 0.08})" stroke-width="1" />`;
     });
 
     // Axis lines
     metrics.forEach((_, i) => {
       const [x, y] = pt(i, 10);
-      html += `<line x1="${cx}" y1="${cy}" x2="${x.toFixed(1)}" y2="${y.toFixed(1)}" stroke="#d5d5ce" stroke-width="0.8" />`;
+      html += `<line x1="${cx}" y1="${cy}" x2="${x.toFixed(1)}" y2="${y.toFixed(1)}" stroke="rgba(255,255,255,0.08)" stroke-width="1" />`;
     });
 
-    // Data polygon (Signature Hanta.gg Electric Yellow fill + Obsidian stroke)
+    // Data polygon (Refined Signal Gold translucent fill + crisp stroke)
     const dataPts = metrics.map((m, i) => pt(i, m.val).map((n) => n.toFixed(1)).join(",")).join(" ");
-    html += `<polygon points="${dataPts}" fill="rgba(255, 225, 0, 0.72)" stroke="#111111" stroke-width="2" />`;
+    html += `<polygon points="${dataPts}" fill="rgba(245, 208, 0, 0.22)" stroke="#f5d000" stroke-width="1.8" />`;
 
     // Data points & Labels
     metrics.forEach((m, i) => {
       const [dx, dy] = pt(i, m.val);
-      html += `<circle cx="${dx.toFixed(1)}" cy="${dy.toFixed(1)}" r="3.4" fill="#111111" />`;
+      html += `<circle cx="${dx.toFixed(1)}" cy="${dy.toFixed(1)}" r="3.2" fill="#f5d000" stroke="#111214" stroke-width="1.2" />`;
 
       const [lx, ly] = pt(i, 12.2);
       const anchor = Math.abs(lx - cx) < 12 ? "middle" : lx > cx ? "start" : "end";
       const shortLabel = RADAR_SHORT_LABELS[m.key] || m.label;
       const yOffset = Math.abs(lx - cx) < 12 ? (ly < cy ? -8 : 10) : -2;
-      html += `<text x="${lx.toFixed(1)}" y="${(ly + yOffset).toFixed(1)}" text-anchor="${anchor}" font-size="10.5" font-weight="700" fill="#111111">${shortLabel}</text>`;
-      html += `<text x="${lx.toFixed(1)}" y="${(ly + yOffset + 12).toFixed(1)}" text-anchor="${anchor}" font-size="9.5" font-weight="800" fill="#6b6b64">${m.val}/10</text>`;
+      html += `<text x="${lx.toFixed(1)}" y="${(ly + yOffset).toFixed(1)}" text-anchor="${anchor}" font-size="10.2" font-weight="600" fill="#e4e4e7">${shortLabel}</text>`;
+      html += `<text x="${lx.toFixed(1)}" y="${(ly + yOffset + 12).toFixed(1)}" text-anchor="${anchor}" font-size="9.5" font-weight="700" fill="#a1a1aa">${m.val}/10</text>`;
     });
 
     svgEl.innerHTML = html;
@@ -383,7 +383,7 @@
                 </div>
               </div>
               <div class="donut-stat">
-                <div class="donut-ring" style="background: conic-gradient(#ffe100 0% 15%, #e4e4de 15% 100%);">
+                <div class="donut-ring" style="background: conic-gradient(#ca9a04 0% 15%, #e4e4e7 15% 100%);">
                   <div class="donut-inner">15%</div>
                 </div>
                 <div>
@@ -491,7 +491,7 @@
               <circle cx="75" cy="112" r="5.5" fill="#111111"/>
               <circle cx="175" cy="86" r="5.5" fill="#111111"/>
               <circle cx="275" cy="60" r="5.5" fill="#111111"/>
-              <circle cx="365" cy="36" r="7" fill="#ffe100" stroke="#111111" stroke-width="2.5"/>
+              <circle cx="365" cy="36" r="6.5" fill="#f5d000" stroke="#111214" stroke-width="2"/>
               <text x="75" y="100" text-anchor="middle" font-size="11" font-weight="800">47.8</text>
               <text x="175" y="74" text-anchor="middle" font-size="11" font-weight="800">54.0</text>
               <text x="275" y="48" text-anchor="middle" font-size="11" font-weight="800">59.1</text>
