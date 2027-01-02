@@ -1049,7 +1049,7 @@
         bankHolder: "안의찬(한타지지)"
       };
       record = {
-        id: `HTG-2026-${codeNum}`,
+        id: `HTG-2027-${codeNum}`,
         submittedAt: now.toLocaleString("ko-KR"),
         statusCode: "PAYMENT_PENDING",
         status: "결제·입금 안내 발송",
